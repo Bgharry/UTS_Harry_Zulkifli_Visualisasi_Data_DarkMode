@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tren Penggunaan Media Sosial Global / Global Social Media Trends (2015–2024)</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="overlay"></div>
+  <header>
+    <h1 id="title"></h1>
+    <p class="subtitle">Visualisasi pertumbuhan pengguna media sosial secara global selama satu dekade terakhir</p>
+    <div class="identity">Harry Zulkifli — NIM 220660121081 — Prodi Informatika — Kelas 7D</div>
+  </header>
+
+  <div class="floating-filter" aria-hidden="false">
+    <label for="yearSelect">📅 Pilih Tahun</label>
+    <select id="yearSelect" class="modern-select" aria-label="Pilih Tahun"></select>
+  </div>
+
+  <main>
+    <div class="controls-desc">Data berikut menunjukkan pertumbuhan pengguna media sosial dari tahun ke tahun (satuan: juta pengguna).</div>
+
+    <section class="chart-container">
+      <h2>1️⃣ Tren Global Total Pengguna</h2>
+      <canvas id="lineChart"></canvas>
+      <p class="desc">Line chart menampilkan total pengguna (semua platform) dari 2015 hingga tahun terpilih.</p>
+    </section>
+
+    <section class="chart-container">
+      <h2>2️⃣ Distribusi Pengguna per Platform</h2>
+      <canvas id="barChart"></canvas>
+      <p class="desc">Bar chart menampilkan jumlah pengguna setiap platform pada tahun terpilih.</p>
+    </section>
+
+    <section class="chart-container">
+      <h2>3️⃣ Proporsi Pengguna Global per Platform</h2>
+      <canvas id="pieChart"></canvas>
+      <p class="desc">Pie chart menunjukkan persentase pengguna tiap platform pada tahun terpilih.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Harry Zulkifli – Fakultas Teknologi Informasi, Universitas Sebelas April (UNSAP)</p>
+  </footer>
+
+  <script src="dataset.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
